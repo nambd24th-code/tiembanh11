@@ -1,0 +1,454 @@
+{
+  "users": [
+    {
+      "id": "admin-1",
+      "email": "admin@gmail.com",
+      "password": "$2b$10$.6hGvAyPN41V7OKWs3ljJOV3J.ncpNUCNovlZ7rlTv1GnaJukSHDO",
+      "name": "Quản trị viên",
+      "role": "ADMIN",
+      "createdAt": "2026-04-19T02:00:04.909Z"
+    },
+    {
+      "id": "084cd5e4-923a-4745-a272-270d3b19d03e",
+      "email": "123@gmail.com",
+      "password": "$2b$10$JvDkjUsRyHR8QnIVpx4EFeB0vX.UwbJS.UCibiNbRv.znPy0luU5W",
+      "name": "hahahihiu",
+      "role": "USER",
+      "createdAt": "2026-04-19T02:21:26.356Z"
+    },
+    {
+      "id": "953d7d1e-2a17-4c64-829c-9c9b7ea7f29c",
+      "email": "nam@gamil.com",
+      "password": "$2b$10$35LBlLST4uOctboNFTsoHurQrtltlVxHlpChpcVO/6Od0jxHOS04u",
+      "name": "nam",
+      "role": "USER",
+      "createdAt": "2026-04-19T03:15:03.516Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "bb4a8677-4a20-42ed-8eef-b513643ed13f",
+      "name": "Bánh Kem Thơm Ngon 1",
+      "price": 83103,
+      "description": "Sản phẩm Bánh Kem tươi mới được làm thủ công mỗi ngày với nguyên liệu cao cấp nhất.",
+      "category": "Bánh Kem",
+      "images": [
+        "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=80"
+      ],
+      "stock": 45,
+      "rating": 4.2024296149286755,
+      "reviewsCount": 0,
+      "createdAt": "2026-04-19T03:44:10.596Z"
+    },
+    {
+      "id": "4282737d-ecf4-452f-ae7b-f5ae4762540e",
+      "name": "Bánh Kem Thơm Ngon 2",
+      "price": 276648,
+      "description": "Sản phẩm Bánh Kem tươi mới được làm thủ công mỗi ngày với nguyên liệu cao cấp nhất.",
+      "category": "Bánh Kem",
+      "images": [
+        "https://picsum.photos/seed/cake1/800/800"
+      ],
+      "stock": 19,
+      "rating": 4.976846747724675,
+      "reviewsCount": 12,
+      "createdAt": "2026-04-19T03:44:10.596Z"
+    },
+    {
+      "id": "fe927cef-08a8-4052-86d6-725895d9a445",
+      "name": "Bánh Kem Thơm Ngon 3",
+      "price": 95183,
+      "description": "Sản phẩm Bánh Kem tươi mới được làm thủ công mỗi ngày với nguyên liệu cao cấp nhất.",
+      "category": "Bánh Kem",
+      "images": [
+        "https://images.unsplash.com/photo-1515037893149-de7f840978e2?auto=format&fit=crop&w=800&q=80"
+      ],
+      "stock": 14,
+      "rating": 4.212268724349524,
+      "reviewsCount": 6,
+      "createdAt": "2026-04-19T03:44:10.596Z"
+    },
+    {
+      "id": "aa43e85e-500e-4d08-90ba-ec82190a96b4",
+      "name": "Bánh Kem Thơm Ngon 4",
+      "price": 397016,
+      "description": "Sản phẩm Bánh Kem tươi mới được làm thủ công mỗi ngày với nguyên liệu cao cấp nhất.",
+      "category": "Bánh Kem",
+      "images": [
+        "https://picsum.photos/seed/cake2/800/800"
+      ],
+      "stock": 47,
+      "rating": 4.633778205181599,
+      "reviewsCount": 4,
+      "createdAt": "2026-04-19T03:44:10.596Z"
+    },
+    {
+      "id": "8b703d3b-3a86-4d20-ad4b-af6b9733ad99",
+      "name": "Bánh Kem Thơm Ngon 5",
+      "price": 113833,
+      "description": "Sản phẩm Bánh Kem tươi mới được làm thủ công mỗi ngày với nguyên liệu cao cấp nhất.",
+      "category": "Bánh Kem",
+      "images": [
+        "https://images.unsplash.com/photo-1571115172099-01ed074199c9?auto=format&fit=crop&w=800&q=80"
+      ],
+      "stock": 18,
+      "rating": 4.829212040583032,
+      "reviewsCount": 9,
+      "createdAt": "2026-04-19T03:44:10.596Z"
+    },
+    {
+      "id": "73d976a1-a9ff-413f-98b5-856e399e2892",
+      "name": "Bánh Kem Thơm Ngon 6",
+      "price": 365568,
+      "description": "Sản phẩm Bánh Kem tươi mới được làm thủ công mỗi ngày với nguyên liệu cao cấp nhất.",
+      "category": "Bánh Kem",
+      "images": [
+        "https://picsum.photos/seed/cake3/800/800"
+      ],
+      "stock": 41,
+      "rating": 4.257680894655107,
+      "reviewsCount": 7,
+      "createdAt": "2026-04-19T03:44:10.596Z"
+    },
+    {
+      "id": "e3fc8395-3113-40cc-a918-609abc56b635",
+      "name": "Bánh Ngọt Thơm Ngon 1",
+      "price": 221034,
+      "description": "Sản phẩm Bánh Ngọt tươi mới được làm thủ công mỗi ngày với nguyên liệu cao cấp nhất.",
+      "category": "Bánh Ngọt",
+      "images": [
+        "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80"
+      ],
+      "stock": 46,
+      "rating": 4.873189794871812,
+      "reviewsCount": 7,
+      "createdAt": "2026-04-19T03:44:10.596Z"
+    },
+    {
+      "id": "e3b304fb-3230-4672-bc6c-78514b568de0",
+      "name": "Bánh Ngọt Thơm Ngon 2",
+      "price": 390861,
+      "description": "Sản phẩm Bánh Ngọt tươi mới được làm thủ công mỗi ngày với nguyên liệu cao cấp nhất.",
+      "category": "Bánh Ngọt",
+      "images": [
+        "https://picsum.photos/seed/pastry1/800/800"
+      ],
+      "stock": 25,
+      "rating": 4.591663385042925,
+      "reviewsCount": 6,
+      "createdAt": "2026-04-19T03:44:10.596Z"
+    },
+    {
+      "id": "1da5b169-a898-4e79-ab77-4ff8339aee4d",
+      "name": "Bánh Ngọt Thơm Ngon 3",
+      "price": 120726,
+      "description": "Sản phẩm Bánh Ngọt tươi mới được làm thủ công mỗi ngày với nguyên liệu cao cấp nhất.",
+      "category": "Bánh Ngọt",
+      "images": [
+        "https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=800&q=80"
+      ],
+      "stock": 39,
+      "rating": 4.78507949230877,
+      "reviewsCount": 5,
+      "createdAt": "2026-04-19T03:44:10.596Z"
+    },
+    {
+      "id": "f09a82be-5ab1-4048-bf95-30decc5b0be8",
+      "name": "Bánh Ngọt Thơm Ngon 4",
+      "price": 340580,
+      "description": "Sản phẩm Bánh Ngọt tươi mới được làm thủ công mỗi ngày với nguyên liệu cao cấp nhất.",
+      "category": "Bánh Ngọt",
+      "images": [
+        "https://picsum.photos/seed/pastry2/800/800"
+      ],
+      "stock": 39,
+      "rating": 4.006491703486471,
+      "reviewsCount": 14,
+      "createdAt": "2026-04-19T03:44:10.596Z"
+    },
+    {
+      "id": "2b6f7e36-e53c-487b-8f09-0940859681e1",
+      "name": "Bánh Ngọt Thơm Ngon 5",
+      "price": 65706,
+      "description": "Sản phẩm Bánh Ngọt tươi mới được làm thủ công mỗi ngày với nguyên liệu cao cấp nhất.",
+      "category": "Bánh Ngọt",
+      "images": [
+        "https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&w=800&q=80"
+      ],
+      "stock": 28,
+      "rating": 4.036110336077986,
+      "reviewsCount": 19,
+      "createdAt": "2026-04-19T03:44:10.596Z"
+    },
+    {
+      "id": "3e063ab4-391e-4b73-bfce-5a20cd1dd088",
+      "name": "Bánh Ngọt Thơm Ngon 6",
+      "price": 99500,
+      "description": "Sản phẩm Bánh Ngọt tươi mới được làm thủ công mỗi ngày với nguyên liệu cao cấp nhất.",
+      "category": "Bánh Ngọt",
+      "images": [
+        "https://picsum.photos/seed/pastry3/800/800"
+      ],
+      "stock": 10,
+      "rating": 4.867894641785777,
+      "reviewsCount": 21,
+      "createdAt": "2026-04-19T03:44:10.596Z"
+    },
+    {
+      "id": "034314ee-2b29-49a7-983d-46e532498d1f",
+      "name": "Bánh Mì Thơm Ngon 1",
+      "price": 343687,
+      "description": "Sản phẩm Bánh Mì tươi mới được làm thủ công mỗi ngày với nguyên liệu cao cấp nhất.",
+      "category": "Bánh Mì",
+      "images": [
+        "https://images.unsplash.com/photo-1509440159596-024903c73445?auto=format&fit=crop&w=800&q=80"
+      ],
+      "stock": 53,
+      "rating": 4.376355701157152,
+      "reviewsCount": 12,
+      "createdAt": "2026-04-19T03:44:10.596Z"
+    },
+    {
+      "id": "d93ebab1-8380-4d85-999c-65bbccbbe215",
+      "name": "Bánh Mì Thơm Ngon 2",
+      "price": 386171,
+      "description": "Sản phẩm Bánh Mì tươi mới được làm thủ công mỗi ngày với nguyên liệu cao cấp nhất.",
+      "category": "Bánh Mì",
+      "images": [
+        "https://picsum.photos/seed/bread1/800/800"
+      ],
+      "stock": 46,
+      "rating": 4.233062794926114,
+      "reviewsCount": 25,
+      "createdAt": "2026-04-19T03:44:10.596Z"
+    },
+    {
+      "id": "f0e25c72-43c5-4c5c-9d98-633d13fc78b1",
+      "name": "Bánh Mì Thơm Ngon 3",
+      "price": 209462,
+      "description": "Sản phẩm Bánh Mì tươi mới được làm thủ công mỗi ngày với nguyên liệu cao cấp nhất.",
+      "category": "Bánh Mì",
+      "images": [
+        "https://images.unsplash.com/photo-1597079910443-60c43fc4f729?auto=format&fit=crop&w=800&q=80"
+      ],
+      "stock": 51,
+      "rating": 4.827928838150273,
+      "reviewsCount": 23,
+      "createdAt": "2026-04-19T03:44:10.596Z"
+    },
+    {
+      "id": "72705df2-3013-41c4-873f-6268fabd04e9",
+      "name": "Bánh Mì Thơm Ngon 4",
+      "price": 393128,
+      "description": "Sản phẩm Bánh Mì tươi mới được làm thủ công mỗi ngày với nguyên liệu cao cấp nhất.",
+      "category": "Bánh Mì",
+      "images": [
+        "https://picsum.photos/seed/bread2/800/800"
+      ],
+      "stock": 55,
+      "rating": 4.826099614085821,
+      "reviewsCount": 21,
+      "createdAt": "2026-04-19T03:44:10.596Z"
+    },
+    {
+      "id": "e95acacb-7c13-46c9-9381-0cd7c57c0ddf",
+      "name": "Bánh Mì Thơm Ngon 5",
+      "price": 238627,
+      "description": "Sản phẩm Bánh Mì tươi mới được làm thủ công mỗi ngày với nguyên liệu cao cấp nhất.",
+      "category": "Bánh Mì",
+      "images": [
+        "https://images.unsplash.com/photo-1585478259715-876acc5be8eb?auto=format&fit=crop&w=800&q=80"
+      ],
+      "stock": 20,
+      "rating": 4.7598078822223595,
+      "reviewsCount": 2,
+      "createdAt": "2026-04-19T03:44:10.596Z"
+    },
+    {
+      "id": "5757ae9f-f966-4ddb-af5a-e4747418a4b3",
+      "name": "Bánh Mì Thơm Ngon 6",
+      "price": 207526,
+      "description": "Sản phẩm Bánh Mì tươi mới được làm thủ công mỗi ngày với nguyên liệu cao cấp nhất.",
+      "category": "Bánh Mì",
+      "images": [
+        "https://picsum.photos/seed/bread3/800/800"
+      ],
+      "stock": 49,
+      "rating": 4.297948237695563,
+      "reviewsCount": 24,
+      "createdAt": "2026-04-19T03:44:10.596Z"
+    },
+    {
+      "name": "Bánh mì Nhân Ngyễn",
+      "price": 1000000,
+      "salePrice": 999999,
+      "description": "ngon",
+      "category": "Bánh Mì",
+      "images": [
+        "data:image/jpeg;base64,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"
+      ],
+      "stock": 7,
+      "rating": 5,
+      "reviewsCount": 0,
+      "id": "7754b4a8-f992-4157-bd2b-1adf869b8cbe",
+      "createdAt": "2026-04-19T04:35:37.454Z"
+    }
+  ],
+  "orders": [
+    {
+      "customerName": "5yuty",
+      "address": "sertgh",
+      "phoneNumber": "0987765454",
+      "items": [
+        {
+          "id": "1",
+          "name": "Bánh Kem Dâu Tây",
+          "price": 350000,
+          "salePrice": 299000,
+          "description": "Bánh kem tươi với dâu tây Đà Lạt mọng nước, cốt bánh gato mềm mịn.",
+          "category": "Bánh Kem",
+          "images": [
+            "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=80"
+          ],
+          "stock": 10,
+          "rating": 5,
+          "reviewsCount": 12,
+          "createdAt": "2026-04-19T02:00:04.755Z",
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 598000,
+      "id": "b4c3893c-426a-4691-843b-e8f2110137c0",
+      "userId": null,
+      "status": "COMPLETED",
+      "createdAt": "2026-04-19T02:05:14.430Z"
+    },
+    {
+      "customerName": "Quản trị viên",
+      "address": "wefrwerf",
+      "phoneNumber": "0987615352",
+      "items": [
+        {
+          "id": "2",
+          "name": "Bánh Croissant Bơ Pháp",
+          "price": 45000,
+          "description": "Bánh sừng bò ngàn lớp thơm nồng mùi bơ Pháp nhập khẩu.",
+          "category": "Bánh Ngọt",
+          "images": [
+            "https://images.unsplash.com/photo-1509440159596-024903c73445?auto=format&fit=crop&w=800&q=80"
+          ],
+          "stock": 50,
+          "rating": 4.8,
+          "reviewsCount": 45,
+          "createdAt": "2026-04-19T02:00:04.755Z",
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 45000,
+      "id": "9f180677-a2ac-4815-b804-43a39ea1e028",
+      "userId": "admin-1",
+      "status": "COMPLETED",
+      "createdAt": "2026-04-19T02:16:23.395Z"
+    },
+    {
+      "customerName": "hahahihiu",
+      "address": "1234",
+      "phoneNumber": "0981252633",
+      "items": [
+        {
+          "id": "1",
+          "name": "Bánh Kem Dâu Tây",
+          "price": 350000,
+          "salePrice": 299000,
+          "description": "Bánh kem tươi với dâu tây Đà Lạt mọng nước, cốt bánh gato mềm mịn.",
+          "category": "Bánh Kem",
+          "images": [
+            "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=80"
+          ],
+          "stock": 10,
+          "rating": 5,
+          "reviewsCount": 12,
+          "createdAt": "2026-04-19T02:00:04.755Z",
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 598000,
+      "id": "59f3d458-959f-4cec-9085-dced276daa56",
+      "userId": "084cd5e4-923a-4745-a272-270d3b19d03e",
+      "status": "COMPLETED",
+      "createdAt": "2026-04-19T02:21:46.435Z"
+    },
+    {
+      "customerName": "Quản trị viên",
+      "address": "23",
+      "phoneNumber": "0967263632",
+      "items": [
+        {
+          "id": "80e61808-4c34-419e-af2e-56991effcaff",
+          "name": "Bánh Kem Chanh Dây",
+          "price": 380000,
+          "description": "Bánh mousse chanh dây chua ngọt sảng khoái.",
+          "category": "Bánh Kem",
+          "images": [
+            "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=80"
+          ],
+          "stock": 26,
+          "rating": 5,
+          "reviewsCount": 1,
+          "createdAt": "2026-04-19T02:27:14.471Z",
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 760000,
+      "id": "c19c24eb-7459-4a7b-b6a1-f1a281a8bbe9",
+      "userId": "admin-1",
+      "status": "COMPLETED",
+      "createdAt": "2026-04-19T02:32:50.681Z"
+    },
+    {
+      "customerName": "Quản trị viên",
+      "address": "ertr",
+      "phoneNumber": "0912345678",
+      "items": [
+        {
+          "id": "260ab077-15ef-4bd1-9eea-b9dfdab273ac",
+          "name": "Bánh Donut Socola",
+          "price": 35000,
+          "description": "Bánh vòng phủ lớp socola đen thượng hạng và cốm màu.",
+          "category": "Bánh Ngọt",
+          "images": [
+            "https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1533910534207-90f2302299a9?auto=format&fit=crop&w=800&q=80"
+          ],
+          "stock": 55,
+          "rating": 5,
+          "reviewsCount": 9,
+          "createdAt": "2026-04-19T02:27:14.471Z",
+          "quantity": 2
+        },
+        {
+          "id": "58946f4f-14a9-4d48-aa9d-d53f9d14e649",
+          "name": "Bánh Mì Baguette Pháp",
+          "price": 25000,
+          "description": "Bánh mì dài truyền thống kiểu Pháp với vỏ giòn và ruột mềm.",
+          "category": "Bánh Mì",
+          "images": [
+            "https://images.unsplash.com/photo-1597079910443-60c43fc4f729?auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1589415421825-631f4523bb12?auto=format&fit=crop&w=800&q=80"
+          ],
+          "stock": 50,
+          "rating": 4,
+          "reviewsCount": 27,
+          "createdAt": "2026-04-19T02:27:14.471Z",
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 95000,
+      "id": "66fe44b0-fa0c-44d1-b568-aeed41318017",
+      "userId": "admin-1",
+      "status": "COMPLETED",
+      "createdAt": "2026-04-19T03:08:59.199Z"
+    }
+  ],
+  "wishlist": []
+}

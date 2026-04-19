@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+  --color-warm-bg: #f0f7ff;
+  --color-olive: #0066cc;
+  --color-accent-blue: #00aaff;
+  --radius-xl: 32px;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-warm-bg text-gray-900;
+  }
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+}
+
+.card {
+  @apply bg-white rounded-xl shadow-sm border border-black/5 overflow-hidden transition-all duration-300;
+}
+
+.card:hover {
+  @apply shadow-md -translate-y-1;
+}
+
+.btn-primary {
+  @apply bg-olive text-white px-6 py-2 rounded-full font-medium transition-opacity hover:opacity-90 disabled:opacity-50 shadow-lg shadow-olive/20;
+}
+
+.btn-secondary {
+  @apply bg-white text-olive border border-olive px-6 py-2 rounded-full font-medium transition-all hover:bg-olive hover:text-white;
+}
+
+.input-field {
+  @apply w-full px-4 py-3 rounded-2xl border border-black/10 focus:outline-none focus:ring-2 focus:ring-olive/20 transition-all;
+}
+
+
